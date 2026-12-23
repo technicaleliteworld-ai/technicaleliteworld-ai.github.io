@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Launcher 27 OS - Smart Launcher</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #020617;
+        --card: #0f172a;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --border: #1e293b;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .box {
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-top: 16px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <strong>App:</strong> Launcher 27 OS - Smart Launcher (<code>com.ioslauncher.launcher.ilauncher.theme</code>)<br />
+      <strong>Developer:</strong> VidoStatus<br />
+      <strong>Effective Date:</strong> December 23, 2026<br />
+      <strong>Contact Email:</strong> <a href="mailto:support@kmsteams.com">support@kmsteams.com</a>
+    </div>
+
+    <p>
+      VidoStatus ("we", "our", or "us") built <strong>Launcher 27 OS - Smart Launcher</strong> as an ad-supported Android home launcher application. This Privacy Policy explains how information is handled when you use our app, what permissions are requested, and what data third-party services (such as Google AdMob and Firebase) may process.
+    </p>
+
+    <h2>1. Information Processed Locally on Your Device</h2>
+    <p>
+      Core launcher personalization and utility features operate locally on your device. We do not sell your personal files, contacts, or notifications, and we do not upload them to our own servers:
+    </p>
+    <ul>
+      <li><strong>Installed Apps &amp; Shortcuts:</strong> Queried locally using Android launcher APIs so you can organize, search, hide, lock (via your device screen lock), launch, or uninstall apps (<code>REQUEST_DELETE_PACKAGES</code> when you choose to uninstall an app).</li>
+      <li><strong>Contacts (Optional — <code>READ_CONTACTS</code>):</strong> Requested only if you grant access in the built-in Contacts feature or pick a contact. Your address book is read strictly on-device for searching, viewing, calling, or messaging and is never uploaded off your device.</li>
+      <li><strong>Notification Access (Optional — <code>NotificationListenerService</code>):</strong> Enabled only if you manually allow Notification Access in Android Settings. Used locally to show app badge counts, notification alerts, and media playback controls. Notification contents are never transmitted to our servers.</li>
+      <li><strong>Photos &amp; Folders (Optional — Photo Picker &amp; Storage Access Framework):</strong> Only the photos, media, or folders you explicitly select are accessed locally on-device for your private gallery, file browser, or wallpapers.</li>
+      <li><strong>System Settings, Overlay &amp; Wallpaper (<code>WRITE_SETTINGS</code>, <code>SYSTEM_ALERT_WINDOW</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>SET_WALLPAPER</code>):</strong> Used only when you enable Control Center brightness/rotation adjustments, the optional Assistive Touch floating menu, or wallpaper synchronization.</li>
+      <li><strong>App Preferences:</strong> Your layout, icon arrangement, theme selections, and settings are stored locally in Android app storage.</li>
+    </ul>
+
+    <h2>2. Theme Downloads &amp; Network Requests</h2>
+    <p>
+      When you browse or download online themes, icon packs, or wallpapers, the app connects securely over HTTPS to deliver the requested theme assets to your device.
+    </p>
+
+    <h2>3. Third-Party Services &amp; Advertising</h2>
+    <p>
+      This app uses third-party SDKs provided by Google that may collect device identifiers, diagnostics, and usage/interaction data to deliver ads and remote configuration:
+    </p>
+    <ul>
+      <li>
+        <strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> Used to display App Open, Interstitial, Rewarded, and Native ads. AdMob may process your Android Advertising ID (<code>AD_ID</code>), IP address (approximate location), device model, OS version, and ad interaction events for ad delivery, frequency capping, fraud prevention, and measurement. Where required (such as the EEA and UK), we display a consent prompt using Google UMP, and you can review or change your ad privacy choices in <em>Home settings &rarr; Privacy &amp; permissions</em>.
+      </li>
+      <li>
+        <strong>Firebase Core &amp; Firebase Remote Config:</strong> Used to dynamically manage app settings such as ad availability, ad unit IDs, cooldown intervals, and privacy links. Firebase may process app instance identifiers and basic device metadata to fetch configuration updates.
+      </li>
+    </ul>
+    <p>
+      For more details on how Google handles data, please review:
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a></li>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a></li>
+    </ul>
+
+    <h2>4. Data Security</h2>
+    <p>
+      All network communication with theme services, Firebase, and Google AdMob uses encrypted HTTPS connections (cleartext HTTP traffic is disabled). Local launcher preferences and imported gallery items remain inside your device's application sandbox.
+    </p>
+
+    <h2>5. Data Retention &amp; Your Choices</h2>
+    <ul>
+      <li><strong>Revoke Permissions Anytime:</strong> You can revoke Contacts, Notification Access, Display Over Other Apps, or Modify System Settings at any time in your Android device Settings.</li>
+      <li><strong>Ad Personalization &amp; Consent:</strong> You can reset or delete your Android Advertising ID in Android Settings (<em>Privacy &rarr; Ads</em>) and manage EEA/UK consent in <em>Home settings &rarr; Privacy &amp; permissions</em>.</li>
+      <li><strong>Delete Local Data:</strong> Uninstalling the app or clearing app storage in Android Settings removes all locally stored launcher settings, downloaded themes, and private gallery items.</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      This app is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal information from children.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <div class="box">
+      If you have any questions, requests, or concerns about this Privacy Policy, please contact:<br />
+      <strong>Developer:</strong> VidoStatus<br />
+      <strong>Email:</strong> <a href="mailto:support@kmsteams.com">support@kmsteams.com</a>
+    </div>
+  </main>
+</body>
+</html>
